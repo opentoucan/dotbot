@@ -18,7 +18,7 @@ jobs:
 
     steps:
       - name: Publish Test Report
-        uses: dorny/test-reporter@b082adf0eced0765477756c2a610396589b8c637 # v2.5.0
+        uses: dorny/test-reporter@cfe4f467e06cc05e761e95598cef167f4cdde525 # v3.3.1
         with:
           artifact: dotnet-results
           name: report
